@@ -1,0 +1,3 @@
+"FolderPath","FolderName","Owner","Sddl"
+"D:\Shares\Users\alex.example","alex.example","CORP\alex.example","O:S-1-5-21-0-0-0-1001G:DUD:P(A;OICI;FA;;;S-1-5-21-0-0-0-1001)(A;OICI;FA;;;SY)(A;OICI;FA;;;BA)"
+"D:\Shares\Users\sam.sample","sam.sample","CORP\sam.sample","O:S-1-5-21-0-0-0-1002G:DUD:P(A;OICI;FA;;;S-1-5-21-0-0-0-1002)(A;OICI;FA;;;SY)(A;OICI;FA;;;BA)"

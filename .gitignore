@@ -1,0 +1,24 @@
+# Generated reports, logs and ACL backups (may reveal permission layouts)
+*_FolderPermissions_*.csv
+*_FolderPermissions_*.html
+*_SharePermissions_*.csv
+FolderAclBackup_*/
+*.icacls.txt
+robocopy_*.log
+logs/
+*.log
+
+# Local configuration copied from examples
+*.local.psd1
+*.local.csv
+account-map.psd1
+robocopy-jobs.csv
+
+# Test and editor artifacts
+testResults.xml
+coverage.xml
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+.DS_Store

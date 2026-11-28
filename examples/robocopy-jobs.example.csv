@@ -1,0 +1,4 @@
+Name,Source,Destination,ExcludeDirectory
+Projects,\\fs01.corp.example.com\projects,E:\Data\Projects,Temp;~snapshot
+Finance,\\fs01.corp.example.com\finance,E:\Data\Finance,
+Archive,\\fs02.corp.example.com\archive$,F:\Archive,Scratch
